@@ -3,7 +3,7 @@ export default function Home() {
     <main className="min-h-screen px-4 py-12 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <h1 className="text-4xl font-bold sm:text-5xl">
-          Welcome to My Project
+          Welcome to My Nextjs Project
         </h1>
 
         <p className="mt-4 max-w-2xl text-lg text-gray-600">
